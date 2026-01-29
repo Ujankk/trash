@@ -1,0 +1,8 @@
+<footer class="app-footer"><!--begin::To the end-->
+    <div class="float-end d-none d-sm-inline">{{ setting('site_name') }}</div><!--end::To the end--><!--begin::Copyright-->
+    <strong>
+        Copyright &copy; {{ date('Y') }}&nbsp;.
+    </strong>
+    All rights reserved.
+    <!--end::Copyright-->
+</footer>

@@ -1,0 +1,33 @@
+@extends('layouts.app')
+
+@section('content')
+    <div class="app-content-header">
+        <div class="container-fluid">
+            @include('partials.breadcrumb', [
+                'title' => 'Post',
+            ])
+        </div>
+    </div>
+    <div class="app-content">
+        <div class="container-fluid">
+            <div class="row">
+
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header">
+                            <a href="{{ route('website.post.create', $website->id) }}" class="btn btn-md btn-primary">Add New</a>
+                            <a href="{{ route('website.post.sync', $website->id) }}" class="btn btn-md btn-primary">Sync</a>
+                            <div class="card-tools"><button type="button" class="btn btn-tool" data-lte-toggle="card-collapse" title="Collapse"><i data-lte-icon="expand" class="bi bi-plus-lg"></i><i data-lte-icon="collapse" class="bi bi-dash-lg"></i></button><button type="button" class="btn btn-tool" data-lte-toggle="card-remove" title="Remove"><i class="bi bi-x-lg"></i></button></div>
+                        </div>
+                        <div class="card-body">
+                            @livewire('website.post.website-post-table', [
+                                'website' => $website
+                            ])
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+@endsection

@@ -1,0 +1,19 @@
+// Fonts
+// @import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+// @import 'variables';
+
+// Bootstrap
+// @import 'bootstrap/scss/bootstrap';
+
+// Toast
+@import "toastr";
+
+.task .new {
+    background: #00000024;
+}
+
+.note-icon-caret::before {
+    content: initial !important;
+}
